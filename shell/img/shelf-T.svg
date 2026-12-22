@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of T1 on the shelf Systems and synthetic biology, drawn by bhb/cover.py of tamnd/biology-agent. -->
+<rect width="700" height="1000" fill="#6A2770"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="350" cy="370" r="46" fill="none" stroke="#8E5C8E" stroke-width="2.4"/>
+<polyline points="350,370 350,348" fill="none" stroke="#C1A4B8" stroke-width="3"/>
+<polygon points="350,336 356.1,349.7 343.9,349.7" fill="#C1A4B8"/>
+<polyline points="350,330 350,324" fill="none" stroke="#C1A4B8" stroke-width="2"/>
+<polyline points="370,335.4 373,330.2" fill="none" stroke="#C1A4B8" stroke-width="2"/>
+<polyline points="384.6,350 389.8,347" fill="none" stroke="#C1A4B8" stroke-width="2"/>
+<polyline points="390,370 396,370" fill="none" stroke="#C1A4B8" stroke-width="2"/>
+<polyline points="384.6,390 389.8,393" fill="none" stroke="#C1A4B8" stroke-width="2"/>
+<polyline points="370,404.6 373,409.8" fill="none" stroke="#C1A4B8" stroke-width="2"/>
+<polyline points="350,410 350,416" fill="none" stroke="#C1A4B8" stroke-width="2"/>
+<polyline points="330,404.6 327,409.8" fill="none" stroke="#C1A4B8" stroke-width="2"/>
+<polyline points="315.4,390 310.2,393" fill="none" stroke="#C1A4B8" stroke-width="2"/>
+<polyline points="310,370 304,370" fill="none" stroke="#C1A4B8" stroke-width="2"/>
+<polyline points="315.4,350 310.2,347" fill="none" stroke="#C1A4B8" stroke-width="2"/>
+<polyline points="330,335.4 327,330.2" fill="none" stroke="#C1A4B8" stroke-width="2"/>
+<polyline points="415.3,210.9 430,217.7 443.9,225.9 457,235.3 469.2,246 480.3,257.7 490.2,270.4 499,284 506.4,298.4 512.4,313.3 517,328.8 520.1,344.7 521.8,360.7 521.9,376.9 520.5,393" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<polyline points="501.5,391.3 539.4,394.6" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<polyline points="455.1,506.1 441.9,515.4 427.9,523.4 413.1,530 397.8,535.2 382.1,539 366.1,541.2 350,542 333.9,541.2 317.9,539 302.2,535.2 286.9,530 272.1,523.4 258.1,515.4 244.9,506.1" fill="none" stroke="#F6F1E4" stroke-width="3.4"/>
+<polyline points="255.8,490.6 234,521.7" fill="none" stroke="#F6F1E4" stroke-width="3.4"/>
+<polyline points="179.5,393 178.1,376.9 178.2,360.7 179.9,344.7 183,328.8 187.6,313.3 193.6,298.4 201,284 209.8,270.4 219.7,257.7 230.8,246 243,235.3 256.1,225.9 270,217.7 284.7,210.9" fill="none" stroke="#F6F1E4" stroke-width="3.4"/>
+<polyline points="292.7,228.1 276.6,193.7" fill="none" stroke="#F6F1E4" stroke-width="3.4"/>
+<circle cx="350" cy="198" r="58" fill="#7B3F7E" stroke="#E9C46A" stroke-width="3.2"/>
+<polyline points="309.4,211.9 390.6,211.9" fill="none" stroke="#C1A4B8" stroke-width="2.4"/>
+<polygon points="317.5,198 363,198 382.5,211.9 363,225.8 317.5,225.8" fill="#6A2770" stroke="#E9C46A" stroke-width="2.6"/>
+<polyline points="317.5,198 317.5,167.4 340.3,167.4" fill="none" stroke="#E9C46A" stroke-width="2.4"/>
+<polygon points="340.3,156.2 353.9,167.4 340.3,178.5" fill="#E9C46A"/>
+<circle cx="499" cy="456" r="58" fill="#7B3F7E" stroke="#F6F1E4" stroke-width="3.2"/>
+<polyline points="458.4,469.9 539.6,469.9" fill="none" stroke="#C1A4B8" stroke-width="2.4"/>
+<polygon points="466.5,456 511.9,456 531.4,469.9 511.9,483.8 466.5,483.8" fill="#6A2770" stroke="#F6F1E4" stroke-width="2.6"/>
+<polyline points="466.5,456 466.5,425.4 489.2,425.4" fill="none" stroke="#F6F1E4" stroke-width="2.4"/>
+<polygon points="489.2,414.2 502.9,425.4 489.2,436.5" fill="#F6F1E4"/>
+<circle cx="201" cy="456" r="58" fill="#7B3F7E" stroke="#F6F1E4" stroke-width="3.2"/>
+<polyline points="160.4,469.9 241.6,469.9" fill="none" stroke="#C1A4B8" stroke-width="2.4"/>
+<polygon points="168.6,456 214,456 233.5,469.9 214,483.8 168.6,483.8" fill="#6A2770" stroke="#F6F1E4" stroke-width="2.6"/>
+<polyline points="168.6,456 168.6,425.4 191.3,425.4" fill="none" stroke="#F6F1E4" stroke-width="2.4"/>
+<polygon points="191.3,414.2 204.9,425.4 191.3,436.5" fill="#F6F1E4"/>
+</g>
+</svg>
