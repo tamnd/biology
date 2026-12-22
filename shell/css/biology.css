@@ -940,6 +940,19 @@ details > summary:hover { color: var(--ink); border-color: var(--ink-3); }
   .facts > span { padding-inline: .8rem; }
   .src li { grid-template-columns: minmax(0, 1fr); }
   .readout { gap: .3rem .9rem; }
+  /* The table of the map fits a phone of 360 px with no scroll. */
+  .shelf-map th, .shelf-map td { padding-inline: 0; }
+  .shelf-map td { width: 1.8rem; }
+  .shelf-map td.tot { padding-right: 0; }
+  .shelf-map tbody th { padding-right: .2rem; font-size: .85rem; }
+  .shelf-map .code { width: 1rem; }
+  .shelf-map .name { margin-left: 1rem; }
+  .shelf-map thead th { font-size: .88rem; }
+  .shelf-map tfoot > * > * { font-size: .85rem; }
+  .shelf-map .dot { font-size: .68rem; }
+  .dot.d3 { width: 1.5rem; height: 1.5rem; }
+  .dot.d4 { width: 1.65rem; height: 1.65rem; }
+  .dot.d5 { width: 1.8rem; height: 1.8rem; }
 }
 
 @media print {
