@@ -1,0 +1,19 @@
+// The site is static assets only, from public/, with no Worker code ("main"). The author has approved the
+// hosting on Cloudflare with this name and the domain biology.tamnd.com. On a deploy, wrangler attaches the custom
+// domain. A URL that names a static file gets it, and each page of the reader is a static index.html. A URL with no
+// file gets the nearest 404.html (shell/404.html, or shell/vi/404.html under /vi/) with the status 404. A request for
+// a static asset does not count against the 100,000 Worker requests a day of Workers Free. The site of the sibling
+// series Physics 3.0 had a Worker that gave its packed pages: on 2026-12-20 it used up that limit, and each page of
+// the reader gave 429. Do not add "main" or "run_worker_first": bhb (site/pack.py) stops a deploy where a page load
+// runs the Worker.
+{
+  "name": "biology",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "routes": [{ "pattern": "biology.tamnd.com", "custom_domain": true }],
+  "observability": { "enabled": false }
+}

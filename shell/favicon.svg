@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Biology 3.0</title>
+  <style>
+    .bg { fill: #1f4d23; } .leaf { fill: #f6f1e4; } .stem { stroke: #f6f1e4; } .seed { fill: #e9c46a; }
+    @media (prefers-color-scheme: dark) { .bg { fill: #d9ecc9; } .leaf { fill: #1f4d23; } .stem { stroke: #1f4d23; } .seed { fill: #a86a0c; } }
+  </style>
+  <rect class="bg" width="64" height="64" rx="14"/>
+  <!-- A seedling: the stem, its two seed leaves, and the seed. -->
+  <path class="stem" d="M32 50V30" fill="none" stroke-width="5"/>
+  <path class="leaf" d="M32 34C31 20 22 12 7 12C8 27 17 35 32 34Z"/>
+  <path class="leaf" d="M32 34C33 20 42 12 57 12C56 27 47 35 32 34Z"/>
+  <ellipse class="seed" cx="32" cy="51" rx="9" ry="6"/>
+</svg>

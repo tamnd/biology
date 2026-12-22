@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of B1 on the shelf Microbes and viruses, drawn by bhb/cover.py of tamnd/biology-agent. -->
+<rect width="700" height="1000" fill="#615215"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="60,551.6 70,552.3 80,553 90,553.6 100,554.1 110,554.5 120,554.7 130,554.9 140,555 150,555 160,554.8 170,554.5 180,554.2 190,553.7 200,553.2 210,552.5 220,551.8 230,551 240,550.1 250,549.2 260,548.3 270,547.3 280,546.3 290,545.3 300,544.3 310,543.3 320,542.4 330,541.5 340,540.7 350,539.9 360,539.2 370,538.6 380,538.1 390,537.6 400,537.3 410,537.1 420,537 430,537 440,537.1 450,537.4 460,537.7 470,538.1 480,538.7 490,539.3 500,540 510,540.8 520,541.6 530,542.5 540,543.5 550,544.5 560,545.5 570,546.5 580,547.4 590,548.4 600,549.4 610,550.3 620,551.1 630,551.9 640,552.6" fill="none" stroke="#F6F1E4" stroke-width="3"/>
+<polyline points="60,573.6 70,574.3 80,575 90,575.6 100,576.1 110,576.5 120,576.7 130,576.9 140,577 150,577 160,576.8 170,576.5 180,576.2 190,575.7 200,575.2 210,574.5 220,573.8 230,573 240,572.1 250,571.2 260,570.3 270,569.3 280,568.3 290,567.3 300,566.3 310,565.3 320,564.4 330,563.5 340,562.7 350,561.9 360,561.2 370,560.6 380,560.1 390,559.6 400,559.3 410,559.1 420,559 430,559 440,559.1 450,559.4 460,559.7 470,560.1 480,560.7 490,561.3 500,562 510,562.8 520,563.6 530,564.5 540,565.5 550,566.5 560,567.5 570,568.5 580,569.4 590,570.4 600,571.4 610,572.3 620,573.1 630,573.9 640,574.6" fill="none" stroke="#F6F1E4" stroke-width="3"/>
+<circle cx="60" cy="551.6" r="4.4" fill="#BDB595"/>
+<circle cx="60" cy="573.6" r="4.4" fill="#BDB595"/>
+<circle cx="80" cy="553" r="4.4" fill="#BDB595"/>
+<circle cx="80" cy="575" r="4.4" fill="#BDB595"/>
+<circle cx="100" cy="554.1" r="4.4" fill="#BDB595"/>
+<circle cx="100" cy="576.1" r="4.4" fill="#BDB595"/>
+<circle cx="120" cy="554.7" r="4.4" fill="#BDB595"/>
+<circle cx="120" cy="576.7" r="4.4" fill="#BDB595"/>
+<circle cx="140" cy="555" r="4.4" fill="#BDB595"/>
+<circle cx="140" cy="577" r="4.4" fill="#BDB595"/>
+<circle cx="160" cy="554.8" r="4.4" fill="#BDB595"/>
+<circle cx="160" cy="576.8" r="4.4" fill="#BDB595"/>
+<circle cx="180" cy="554.2" r="4.4" fill="#BDB595"/>
+<circle cx="180" cy="576.2" r="4.4" fill="#BDB595"/>
+<circle cx="200" cy="553.2" r="4.4" fill="#BDB595"/>
+<circle cx="200" cy="575.2" r="4.4" fill="#BDB595"/>
+<circle cx="220" cy="551.8" r="4.4" fill="#BDB595"/>
+<circle cx="220" cy="573.8" r="4.4" fill="#BDB595"/>
+<circle cx="240" cy="550.1" r="4.4" fill="#BDB595"/>
+<circle cx="240" cy="572.1" r="4.4" fill="#BDB595"/>
+<circle cx="260" cy="548.3" r="4.4" fill="#BDB595"/>
+<circle cx="260" cy="570.3" r="4.4" fill="#BDB595"/>
+<circle cx="280" cy="546.3" r="4.4" fill="#BDB595"/>
+<circle cx="280" cy="568.3" r="4.4" fill="#BDB595"/>
+<circle cx="300" cy="544.3" r="4.4" fill="#BDB595"/>
+<circle cx="300" cy="566.3" r="4.4" fill="#BDB595"/>
+<circle cx="320" cy="542.4" r="4.4" fill="#BDB595"/>
+<circle cx="320" cy="564.4" r="4.4" fill="#BDB595"/>
+<circle cx="340" cy="540.7" r="4.4" fill="#BDB595"/>
+<circle cx="340" cy="562.7" r="4.4" fill="#BDB595"/>
+<circle cx="360" cy="539.2" r="4.4" fill="#BDB595"/>
+<circle cx="360" cy="561.2" r="4.4" fill="#BDB595"/>
+<circle cx="380" cy="538.1" r="4.4" fill="#BDB595"/>
+<circle cx="380" cy="560.1" r="4.4" fill="#BDB595"/>
+<circle cx="400" cy="537.3" r="4.4" fill="#BDB595"/>
+<circle cx="400" cy="559.3" r="4.4" fill="#BDB595"/>
+<circle cx="420" cy="537" r="4.4" fill="#BDB595"/>
+<circle cx="420" cy="559" r="4.4" fill="#BDB595"/>
+<circle cx="440" cy="537.1" r="4.4" fill="#BDB595"/>
+<circle cx="440" cy="559.1" r="4.4" fill="#BDB595"/>
+<circle cx="460" cy="537.7" r="4.4" fill="#BDB595"/>
+<circle cx="460" cy="559.7" r="4.4" fill="#BDB595"/>
+<circle cx="480" cy="538.7" r="4.4" fill="#BDB595"/>
+<circle cx="480" cy="560.7" r="4.4" fill="#BDB595"/>
+<circle cx="500" cy="540" r="4.4" fill="#BDB595"/>
+<circle cx="500" cy="562" r="4.4" fill="#BDB595"/>
+<circle cx="520" cy="541.6" r="4.4" fill="#BDB595"/>
+<circle cx="520" cy="563.6" r="4.4" fill="#BDB595"/>
+<circle cx="540" cy="543.5" r="4.4" fill="#BDB595"/>
+<circle cx="540" cy="565.5" r="4.4" fill="#BDB595"/>
+<circle cx="560" cy="545.5" r="4.4" fill="#BDB595"/>
+<circle cx="560" cy="567.5" r="4.4" fill="#BDB595"/>
+<circle cx="580" cy="547.4" r="4.4" fill="#BDB595"/>
+<circle cx="580" cy="569.4" r="4.4" fill="#BDB595"/>
+<circle cx="600" cy="549.4" r="4.4" fill="#BDB595"/>
+<circle cx="600" cy="571.4" r="4.4" fill="#BDB595"/>
+<circle cx="620" cy="551.1" r="4.4" fill="#BDB595"/>
+<circle cx="620" cy="573.1" r="4.4" fill="#BDB595"/>
+<circle cx="640" cy="552.6" r="4.4" fill="#BDB595"/>
+<circle cx="640" cy="574.6" r="4.4" fill="#BDB595"/>
+<polygon points="258.7,370 288,367 303.6,523.1 274.4,526" fill="#615215" stroke="#F6F1E4" stroke-width="2.8"/>
+<polyline points="260.4,386.9 288.9,376.1" fill="none" stroke="#BDB595" stroke-width="2.2"/>
+<polyline points="261.7,399.9 290.2,389.1" fill="none" stroke="#BDB595" stroke-width="2.2"/>
+<polyline points="263,412.9 291.5,402.1" fill="none" stroke="#BDB595" stroke-width="2.2"/>
+<polyline points="264.4,425.9 292.8,415.1" fill="none" stroke="#BDB595" stroke-width="2.2"/>
+<polyline points="265.7,438.9 294.1,428.1" fill="none" stroke="#BDB595" stroke-width="2.2"/>
+<polyline points="267,451.9 295.4,441.1" fill="none" stroke="#BDB595" stroke-width="2.2"/>
+<polyline points="268.3,464.9 296.7,454.1" fill="none" stroke="#BDB595" stroke-width="2.2"/>
+<polyline points="269.6,477.9 298,467.2" fill="none" stroke="#BDB595" stroke-width="2.2"/>
+<polyline points="270.9,490.9 299.3,480.2" fill="none" stroke="#BDB595" stroke-width="2.2"/>
+<polyline points="272.2,503.9 300.6,493.2" fill="none" stroke="#BDB595" stroke-width="2.2"/>
+<polyline points="273.5,516.9 302,506.2" fill="none" stroke="#BDB595" stroke-width="2.2"/>
+<polyline points="271.1,522.4 187.8,457.9 116.4,551.7" fill="none" stroke="#F6F1E4" stroke-width="3"/>
+<polyline points="271.1,522.4 215.5,439.3 174.9,545.8" fill="none" stroke="#BDB595" stroke-width="3"/>
+<polyline points="271.1,522.4 244.7,456.1 237.3,539.6" fill="none" stroke="#F6F1E4" stroke-width="3"/>
+<polyline points="306.2,518.9 375,439.1 463.6,516.9" fill="none" stroke="#F6F1E4" stroke-width="3"/>
+<polyline points="306.2,518.9 344.2,426.4 405.1,522.7" fill="none" stroke="#BDB595" stroke-width="3"/>
+<polyline points="306.2,518.9 318.8,448.6 342.7,529" fill="none" stroke="#F6F1E4" stroke-width="3"/>
+<polygon points="259.4,523.6 317.9,517.7 313.4,531.9 266.6,536.6" fill="#BDB595" stroke="#F6F1E4" stroke-width="2.4"/>
+<polyline points="276.3,535.6 275.3,544.6" fill="none" stroke="#F6F1E4" stroke-width="3"/>
+<polyline points="290,534.3 290.9,543.1" fill="none" stroke="#F6F1E4" stroke-width="3"/>
+<polyline points="303.7,532.9 306.5,541.5" fill="none" stroke="#F6F1E4" stroke-width="3"/>
+<polygon points="251.2,363.8 294.1,359.5 295,368.3 252.1,372.6" fill="#F6F1E4"/>
+<polygon points="255.9,194 320.4,228.9 329,314.7 272.7,361.7 208.1,326.8 199.5,241" fill="#615215"/>
+<polyline points="220.4,252.7 224.7,254.4 229,255.9 233.2,257 237.4,257.5 241.5,257.4 245.6,256.7 249.6,255.3 253.5,253.4 257.5,251.1 261.3,248.6 265.2,246 269.1,243.7 273.1,241.8 277.1,240.4 281.1,239.7 285.3,239.6 289.4,240.2 293.7,241.3 298,242.8 302.3,244.5" fill="none" stroke="#E9C46A" stroke-width="3.4"/>
+<polyline points="221.9,268.2 226.2,269.4 230.4,270 234.5,270 238.6,269.3 242.6,268 246.5,266.1 250.5,263.8 254.3,261.3 258.2,258.8 262.1,256.4 266.1,254.5 270.1,253 274.1,252.2 278.2,252.1 282.4,252.6 286.7,253.6 290.9,255.1 295.3,256.8 299.6,258.5 303.8,260" fill="none" stroke="#E9C46A" stroke-width="3.4"/>
+<polyline points="223.4,282.4 227.5,282.5 231.6,281.9 235.6,280.6 239.5,278.8 243.5,276.5 247.3,274 251.2,271.5 255.1,269.1 259.1,267.1 263,265.6 267.1,264.7 271.2,264.5 275.4,265 279.6,266 283.9,267.4 288.2,269.1 292.5,270.8 296.8,272.4 301.1,273.6 305.3,274.2" fill="none" stroke="#E9C46A" stroke-width="3.4"/>
+<polyline points="224.6,294.4 228.6,293.2 232.5,291.4 236.5,289.2 240.3,286.7 244.2,284.2 248.1,281.8 252.1,279.7 256,278.2 260.1,277.3 264.2,277 268.4,277.4 272.6,278.4 276.9,279.8 281.2,281.5 285.5,283.2 289.8,284.7 294,286 298.3,286.7 302.4,286.8 306.5,286.2" fill="none" stroke="#E9C46A" stroke-width="3.4"/>
+<polyline points="225.5,304.1 229.5,301.9 233.3,299.4 237.2,296.9 241.1,294.5 245,292.4 249,290.8 253.1,289.8 257.2,289.5 261.3,289.8 265.6,290.8 269.8,292.1 274.1,293.8 278.5,295.5 282.7,297.1 287,298.4 291.2,299.1 295.4,299.3 299.5,298.8 303.5,297.6 307.4,295.9" fill="none" stroke="#E9C46A" stroke-width="3.4"/>
+<polyline points="226.3,312.1 230.2,309.6 234.1,307.2 238,305.1 242,303.4 246,302.4 250.1,302 254.3,302.3 258.5,303.1 262.8,304.5 267.1,306.1 271.4,307.8 275.7,309.4 280,310.7 284.2,311.6 288.4,311.8 292.5,311.3 296.5,310.2 300.4,308.5 304.4,306.4 308.3,303.9" fill="none" stroke="#E9C46A" stroke-width="3.4"/>
+<polyline points="199.5,241 261.9,254.4 320.4,228.9" fill="none" stroke="#BDB595" stroke-width="1.8"/>
+<polyline points="255.9,194 261.9,254.4" fill="none" stroke="#BDB595" stroke-width="1.8"/>
+<polyline points="208.1,326.8 269.7,332.4 329,314.7" fill="none" stroke="#BDB595" stroke-width="1.8"/>
+<polyline points="272.7,361.7 269.7,332.4" fill="none" stroke="#BDB595" stroke-width="1.8"/>
+<polygon points="255.9,194 320.4,228.9 329,314.7 272.7,361.7 208.1,326.8 199.5,241" fill="none" stroke="#F6F1E4" stroke-width="3.4"/>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+/* The cloth of each shelf, from bhb/cover.py of tamnd/biology-agent. Do not edit: bhb site gen writes it. */
+:root { --cloth-ink: #F6F1E4; --cloth-gold: #E9C46A; }
+.shelf-S { --cloth: #A8432C; --cloth-line: #D8AF9E; }
+.shelf-F { --cloth: #3F4B59; --cloth-line: #B0B2AF; }
+.shelf-M { --cloth: #5A3796; --cloth-line: #BBAAC6; }
+.shelf-C { --cloth: #0B6E70; --cloth-line: #9DBFB8; }
+.shelf-G { --cloth: #24479C; --cloth-line: #A6B0C9; }
+.shelf-D { --cloth: #A93A63; --cloth-line: #D9ABB3; }
+.shelf-B { --cloth: #77651A; --cloth-line: #C6BC97; }
+.shelf-P { --cloth: #2F7A2E; --cloth-line: #AAC49F; }
+.shelf-A { --cloth: #7D4A22; --cloth-line: #C8B29A; }
+.shelf-N { --cloth: #1D2145; --cloth-line: #A4A2A8; }
+.shelf-H { --cloth: #861A2C; --cloth-line: #CB9F9E; }
+.shelf-E { --cloth: #17402F; --cloth-line: #A1AE9F; }
+.shelf-L { --cloth: #1C6C9C; --cloth-line: #A3BEC9; }
+.shelf-T { --cloth: #82308A; --cloth-line: #CAA8C2; }
+.shelf-X { --cloth: #2B2724; --cloth-line: #A9A49B; }
