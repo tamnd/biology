@@ -2,9 +2,9 @@
 
 This repository holds the website of Biology 3.0.
 
-Biology 3.0 is an open handbook of all of biology, from the first look at a leaf to current research, by Duc-Tam Nguyen, in English and Vietnamese. It is the sibling of [Math 3.0](https://math3.tamnd.com) and [Physics 3.0](https://physics3.tamnd.com). The plan has 260 volumes on 15 shelves. The text is planned for [biology-handbook](https://github.com/tamnd/biology-handbook), the Lean source of the mathematics of the models for [biology-lean](https://github.com/tamnd/biology-lean), and the tools that check and build the books for [biology-agent](https://github.com/tamnd/biology-agent). This repository holds the static sources of the site; biology-agent builds the pages of the volumes from the books.
+Biology 3.0 is an open handbook of all of biology, from the first look at a leaf to current research, by Duc-Tam Nguyen, in English and Vietnamese. It is the sibling of [Math 3.0](https://math3.tamnd.com) and [Physics 3.0](https://physics3.tamnd.com). The plan has 260 volumes on 15 shelves. The text is in [biology-handbook](https://github.com/tamnd/biology-handbook), the Lean source of the mathematics of the models is in [biology-lean](https://github.com/tamnd/biology-lean), and the tools that check and build the books are in [biology-agent](https://github.com/tamnd/biology-agent). This repository holds the static sources of the site; biology-agent builds the pages of the volumes from the books.
 
-**Status: the work has just started.** No volume is written, and the site is not deployed yet. Its address will be biology.tamnd.com. The pages describe the plan and say so.
+**Status: the first six volumes are written as drafts, and the site is not deployed yet.** The books are on the [releases page](https://github.com/tamnd/biology-handbook/releases) of biology-handbook, as PDF and EPUB files in English and Vietnamese. The address of the site will be biology.tamnd.com.
 
 ## Layout
 
@@ -38,7 +38,7 @@ Then open http://localhost:8000. On the first run the build installs KaTeX with 
 
 The pages under `/read/` will come from the handbook. `bhb site sync` takes biology-handbook at a branch, tag or commit (default `main`), draws its figures, writes a page for each chapter or section into `site/read/` with `shell/layout/page.html`, and then builds and checks the site.
 
-The build then fills three markers of `index.html` and `vi/index.html` from `site/read/volumes.json` (and `site/vi/read/volumes.json`): `<!-- shelf:css -->` becomes the link to the colours of the covers, the text between `<!-- shelf:books -->` and `<!-- /shelf:books -->` becomes a row of covers for each stage with the state of each book and its links, and the text between `<!-- shelf:next -->` and `<!-- /shelf:next -->` becomes the spines of the next volumes. Without `site/read/`, the text between the markers stays: it says that no volume is written yet. Each cover is drawn from the data of its volume by `bhb/cover.py`: the colour of the shelf, the code, the title, the level and a picture for the shelf.
+The build then fills three markers of `index.html` and `vi/index.html` from `site/read/volumes.json` (and `site/vi/read/volumes.json`): `<!-- shelf:css -->` becomes the link to the colours of the covers, the text between `<!-- shelf:books -->` and `<!-- /shelf:books -->` becomes a row of covers for each stage with the state of each book and its links, and the text between `<!-- shelf:next -->` and `<!-- /shelf:next -->` becomes the spines of the next volumes. Without `site/read/`, the text between the markers stays: it names the volumes that have drafts and links to the releases of the handbook. Each cover is drawn from the data of its volume by `bhb/cover.py`: the colour of the shelf, the code, the title, the level and a picture for the shelf.
 
 ## Deploy
 
